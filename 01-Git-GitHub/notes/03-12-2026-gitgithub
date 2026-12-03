@@ -1,1 +1,107 @@
+03/12/2026
+
+What is Git?
+Open source, distributed Version control system
+uses-> track code changes, who changes the code, code collaborations with dev..,work with multiple branches..,
+
+What is GitHub?
+GitHub is an online platform -> hosts Git repositories and supports collaboration between developers.
+uses-> store projects online, share code, collaborate, review other dev code, manage issues and pull requests..
+
+There are four important places:
+1.	Working Directory: Where you create and modify files.
+2.	Staging Area: Where you prepare changes for committing.
+3.	Local Repository: Where Git stores committed versions on your computer.
+4.	Remote Repository: The repository hosted online, for example on GitHub.
+
+If I want to configure username and email then
+git config --global user.name "Harshini R"
+git config --global user.email your-email@gmail.com
+
+--global  means configuration applies to all git repositories for you windows user account
+
+Git Architecture and Workflow
+
+1) working directory->create, edit and delete project files
+2) staging Area-> make changes to update the file “the next commit”…Ex: git add filename
+3) local repository-> git permanently records your committed snapshots…Ex: git commit -m “message”
+4) Remote repository-> only repo hosted on github ….Ex: git push
+
+
+GitHub Repository Creation – Short Notes
+1. Create a GitHub Account
+2. Create a New Repository
+3. Copy Repository URL
+“in cmd”
+4. Clone Repository
+git clone https://github.com/username/repository-name.git
+5. Navigate into Repository 
+cd repository-name
+6. Create Folders and Files
+mkdir notes -> creates folder
+echo # My Notes > notes\README.md -> created file and add text which mentioned after echo key word 
+7. Check File Status
+git status
+Displays modified, new and staged files.
+8. Stage Files
+git add .
+Moves changes to the staging area.
+9. Commit Changes
+git commit -m "Initial commit"
+Saves staged changes in the local Git repository.
+10. Push to GitHub
+git push origin main
+Uploads committed changes to the remote GitHub repository.
+Daily GitHub Workflow
+Whenever you update your learning notes or code:
+git add .
+git commit -m "Add Python learning notes"
+git push origin main
+
+5. Creating Project Folders Using CMD
+Useful commands:
+•	mkdir – Creates a new folder.
+•	cd – Changes the current directory.
+•	cd .. – Moves to the parent directory.
+•	dir – Lists files and folders.
+•	echo – Displays text or writes text into a file.
+Example:
+mkdir Git-GitHub
+cd Git-GitHub
+mkdir notes
+mkdir commands
+mkdir practice
+
+6. Creating README Files
+Example:
+echo # Python Notes > notes\README.md
+echo # Python Examples > code-snippets\README.md
+echo # Python Practice > practice\README.md
+•	echo – Writes text into a file.
+•	> – Creates a file or overwrites existing content.
+•	>> – Appends content without deleting existing content.
+•	README.md – A Markdown file used to describe a project or folder.
+
+7. Git Commands – Basic Introduction
+Command	Purpose
+git init	Initializes a Git repository
+git status	Checks the current status of files
+git add	Stages changes for commit
+git commit	Saves staged changes as a version
+git log	Displays commit history
+Understanding Git Commit
+Example:
+git commit -m "Initial commit"
+•	git commit – Saves staged changes.
+•	-m – Specifies a commit message.
+•	"Initial commit" – Describes what the commit contains.
+Important: -m does not mean main. It means message.
+
+8. Where Do Developers Use Git?
+Developers commonly use Git through:
+•	Command Prompt (CMD)
+•	Git Bash
+•	VS Code Terminal
+•	IntelliJ IDEA / STS Terminal
+Git commands work across these terminals when Git is installed and configured.
 
