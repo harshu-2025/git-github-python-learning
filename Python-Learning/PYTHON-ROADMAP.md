@@ -10,23 +10,23 @@
 
 ### 1. Introduction to Python
 - [D] What is Python?
-- [ ] History and evolution of Python
-- [ ] Features of Python
-- [ ] Advantages and disadvantages
-- [ ] Applications of Python
-- [ ] Python use cases in software development
-- [ ] Python vs Java vs C++
-- [ ] Python interpreter and execution process
-- [ ] Compiled vs interpreted languages
-- [ ] Python versions (Python 3)
-- [ ] Installing Python
-- [ ] Setting up Python environment
-- [ ] Python installation verification
-- [ ] Running Python programs
-- [ ] Interactive mode vs script mode
-- [ ] Python IDEs and code editors
-- [ ] VS Code setup for Python
-- [ ] Python file structure and `.py` extension
+- [D] History and evolution of Python
+- [D] Features of Python
+- [D] Advantages and disadvantages
+- [D] Applications of Python
+- [D] Python use cases in software development
+- [D] Python vs Java vs C++
+- [D] Python interpreter and execution process
+- [D] Compiled vs interpreted languages
+- [D] Python versions (Python 3)
+- [D] Installing Python
+- [D] Setting up Python environment
+- [D] Python installation verification
+- [D] Running Python programs
+- [D] Interactive mode vs script mode
+- [D] Python IDEs and code editors
+- [D] VS Code setup for Python
+- [D] Python file structure and `.py` extension
 
 ### 2. Python Syntax and Fundamentals
 - [ ] Python syntax and indentation
