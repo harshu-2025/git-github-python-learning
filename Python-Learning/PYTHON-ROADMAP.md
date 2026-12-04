@@ -9,7 +9,7 @@
 ## PHASE 1 – Python Fundamentals
 
 ### 1. Introduction to Python
-- [ ] What is Python?
+- [D] What is Python?
 - [ ] History and evolution of Python
 - [ ] Features of Python
 - [ ] Advantages and disadvantages
