@@ -29,10 +29,10 @@
 - [D] Python file structure and `.py` extension
 
 ### 2. Python Syntax and Fundamentals
-- [ ] Python syntax and indentation
-- [ ] Statements and expressions
-- [ ] Comments (single-line and multiline conventions)
-- [ ] Keywords and identifiers
+- [D] Python syntax and indentation
+- [D] Statements and expressions
+- [D] Comments (single-line and multiline conventions)
+- [D] Keywords and identifiers
 - [ ] Variables and variable naming rules
 - [ ] Dynamic typing
 - [ ] Multiple variable assignment
